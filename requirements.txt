@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+torch
+yfinance
+arch
+seaborn
+scipy
+matplotlib
+jupyter
+vectorbt
